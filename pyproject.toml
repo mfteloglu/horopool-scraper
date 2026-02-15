@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "horopool-scraper"
+version = "0.1.0"
+description = "Watch-focused scraper and tracker for horopool.com"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+  { name = "Horopool Scraper" }
+]
+keywords = ["scraper", "watches", "horopool", "tracking"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+tls = ["certifi>=2024.2.2"]
+
+[project.scripts]
+horopool = "horopool_scraper.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
