@@ -17,7 +17,7 @@ Python 3.11+ is required.
 ### Option A: Install from local source
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/mfteloglu/horopool-scraper.git
 cd horopool-scraper
 python3 -m venv .venv
 source .venv/bin/activate
